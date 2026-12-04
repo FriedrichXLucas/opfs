@@ -8,7 +8,7 @@ That increase the compability to run browser only libarys also with deno/bun.
 ## Usage
 
 ```javascript
-import OpfsFallbackInstaller from "OpfsFallbackInstaller.class.js";
+import OpfsFallbackInstaller from "./src/OpfsFallbackInstaller.class.js";
 
 await OpfsFallbackInstaller.install({ persistentDirectoryPath: "./test" });
 ```
@@ -16,7 +16,7 @@ await OpfsFallbackInstaller.install({ persistentDirectoryPath: "./test" });
 or with temporary directory
 
 ```javascript
-import OpfsFallbackInstaller from "OpfsFallbackInstaller.class.js";
+import OpfsFallbackInstaller from "./src/OpfsFallbackInstaller.class.js";
 
 await OpfsFallbackInstaller.install();
 ```
