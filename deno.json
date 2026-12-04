@@ -1,13 +1,8 @@
 {
-	"name": "@hypoke/ecmadom",
-	"version": "1.1.1",
+	"name": "@hypoke/opfs",
+	"version": "1.0.0",
 	"license": "Fair",
 	"exports": "./mod.js",
-	"nodeModulesDir": "auto",
-	"lock": {
-		"path": "./assets/system/deno.lock",
-		"frozen": true
-	},
 	"fmt": {
 		"useTabs": true,
 		"lineWidth": 120,
@@ -17,7 +12,7 @@
 		"proseWrap": "preserve"
 	},
 	"lint": {
-		"include": ["src/", "tests/", "mod.ts", "./assets/system/bstypes.d.ts"],
+		"include": ["src/", "tests/", "mod.ts", "./mod.d.ts"],
 		"rules": {
 			"tags": ["recommended"],
 			"exclude": ["no-window"]
